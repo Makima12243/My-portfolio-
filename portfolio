@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Universal Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: white; font-family: 'Inter', sans-serif; }
+        .card { background: #1e293b; border-radius: 15px; padding: 20px; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); border: 1px solid #38bdf8; }
+    </style>
+</head>
+<body class="p-5 md:p-20">
+
+    <!-- Header Section -->
+    <header class="text-center mb-16">
+        <h1 class="text-5xl font-bold mb-4">Your Name</h1>
+        <p class="text-blue-400 text-xl">Creator, Designer & Developer</p>
+        <p class="text-gray-400 mt-4 max-w-2xl mx-auto">This is my personal space where I share everything I do—from code to art to thoughts.</p>
+    </header>
+
+    <!-- The "Everything" Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- 1. ADD AN IMAGE PROJECT -->
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250" alt="Project" class="rounded-lg mb-4 w-full object-cover">
+            <h3 class="text-xl font-bold">Graphic Design Work</h3>
+            <p class="text-gray-400 text-sm mt-2">A description of your visual art or photography.</p>
+            <a href="#" class="inline-block mt-4 text-blue-400 hover:underline">View Project →</a>
+        </div>
+
+        <!-- 2. ADD A YOUTUBE VIDEO -->
+        <div class="card">
+            <div class="aspect-video mb-4">
+                <iframe class="w-full h-full rounded-lg" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <h3 class="text-xl font-bold">Video Production</h3>
+            <p class="text-gray-400 text-sm mt-2">You can embed any YouTube or Vimeo video here.</p>
+        </div>
+
+        <!-- 3. ADD A TEXT/BLOG POST -->
+        <div class="card flex flex-col justify-between">
+            <div>
+                <span class="text-xs font-bold bg-blue-600 px-2 py-1 rounded">BLOG</span>
+                <h3 class="text-xl font-bold mt-3">My Thoughts on AI</h3>
+                <p class="text-gray-400 text-sm mt-2">"The future of technology is not just about code, but about how we use it to help people..."</p>
+            </div>
+            <a href="#" class="inline-block mt-4 text-blue-400 hover:underline">Read More →</a>
+        </div>
+
+        <!-- 4. ADD A LINK / SOCIAL MEDIA -->
+        <div class="card text-center flex flex-col items-center justify-center border-2 border-dashed border-gray-700">
+            <h3 class="text-xl font-bold">Follow My Journey</h3>
+            <div class="flex gap-4 mt-4">
+                <a href="#" class="p-2 bg-gray-700 rounded-full hover:bg-blue-500 transition">Twitter</a>
+                <a href="#" class="p-2 bg-gray-700 rounded-full hover:bg-pink-500 transition">Instagram</a>
+            </div>
+        </div>
+
+        <!-- 5. ADD A DOWNLOADABLE FILE -->
+        <div class="card">
+            <h3 class="text-xl font-bold">My Resume / CV</h3>
+            <p class="text-gray-400 text-sm mt-2">Download my full professional history here.</p>
+            <button class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition">
+                Download PDF
+            </button>
+        </div>
+
+        <!-- 6. ADD A "COMING SOON" BOX -->
+        <div class="card flex items-center justify-center opacity-50">
+            <p class="italic text-gray-500 underline text-lg">Adding more soon...</p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 text-center text-gray-500 border-t border-gray-800 pt-10">
+        <p>&copy; 2024 Your Name. Built from scratch.</p>
+    </footer>
+
+</body>
+</html>
